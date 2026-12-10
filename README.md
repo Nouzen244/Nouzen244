@@ -10,7 +10,7 @@
     </p>
 
 <p align="center">
-  <a href="https://t.me/Nouzeb224">
+  <a href="https://t.me/Nouzen224">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
   <a href="https://github.com/Nouzen244">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
